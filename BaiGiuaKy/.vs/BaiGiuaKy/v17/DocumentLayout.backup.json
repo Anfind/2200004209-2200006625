@@ -1,0 +1,296 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|c:\\users\\dell\\desktop\\b\u00E0i gi\u1EEFa k\u1EF3\\baigiuaky\\baigiuaky\\views\\departments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|solutionrelative:baigiuaky\\views\\departments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|c:\\users\\dell\\desktop\\b\u00E0i gi\u1EEFa k\u1EF3\\baigiuaky\\baigiuaky\\views\\departments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|solutionrelative:baigiuaky\\views\\departments\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|c:\\users\\dell\\desktop\\b\u00E0i gi\u1EEFa k\u1EF3\\baigiuaky\\baigiuaky\\views\\departments\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|solutionrelative:baigiuaky\\views\\departments\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|c:\\users\\dell\\desktop\\b\u00E0i gi\u1EEFa k\u1EF3\\baigiuaky\\baigiuaky\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|solutionrelative:baigiuaky\\models\\department.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|c:\\users\\dell\\desktop\\b\u00E0i gi\u1EEFa k\u1EF3\\baigiuaky\\baigiuaky\\models\\studentdb22bitv04context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|solutionrelative:baigiuaky\\models\\studentdb22bitv04context.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|c:\\users\\dell\\desktop\\b\u00E0i gi\u1EEFa k\u1EF3\\baigiuaky\\baigiuaky\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|solutionrelative:baigiuaky\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|c:\\users\\dell\\desktop\\b\u00E0i gi\u1EEFa k\u1EF3\\baigiuaky\\baigiuaky\\models\\studentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|solutionrelative:baigiuaky\\models\\studentviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|c:\\users\\dell\\desktop\\b\u00E0i gi\u1EEFa k\u1EF3\\baigiuaky\\baigiuaky\\views\\departments\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|solutionrelative:baigiuaky\\views\\departments\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|c:\\users\\dell\\desktop\\b\u00E0i gi\u1EEFa k\u1EF3\\baigiuaky\\baigiuaky\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|solutionrelative:baigiuaky\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|c:\\users\\dell\\desktop\\b\u00E0i gi\u1EEFa k\u1EF3\\baigiuaky\\baigiuaky\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|solutionrelative:baigiuaky\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|c:\\users\\dell\\desktop\\b\u00E0i gi\u1EEFa k\u1EF3\\baigiuaky\\baigiuaky\\views\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|solutionrelative:baigiuaky\\views\\students\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|c:\\users\\dell\\desktop\\b\u00E0i gi\u1EEFa k\u1EF3\\baigiuaky\\baigiuaky\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|solutionrelative:baigiuaky\\views\\students\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|c:\\users\\dell\\desktop\\b\u00E0i gi\u1EEFa k\u1EF3\\baigiuaky\\baigiuaky\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|solutionrelative:baigiuaky\\controllers\\studentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|c:\\users\\dell\\desktop\\b\u00E0i gi\u1EEFa k\u1EF3\\baigiuaky\\baigiuaky\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|solutionrelative:baigiuaky\\controllers\\departmentscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|c:\\users\\dell\\desktop\\b\u00E0i gi\u1EEFa k\u1EF3\\baigiuaky\\baigiuaky\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AC44E11D-58DF-4A08-B06F-00F62B5AF606}|BaiGiuaKy\\BaiGiuaKy.csproj|solutionrelative:baigiuaky\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Migrations\\20250801064818_Init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|solutionrelative:BaiGiuaKy\\Migrations\\20250801064818_Init.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Views\\Departments\\Details.cshtml",
+              "RelativeDocumentMoniker": "BaiGiuaKy\\Views\\Departments\\Details.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Views\\Departments\\Details.cshtml",
+              "RelativeToolTip": "BaiGiuaKy\\Views\\Departments\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T07:47:56.019Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Views\\Departments\\Delete.cshtml",
+              "RelativeDocumentMoniker": "BaiGiuaKy\\Views\\Departments\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Views\\Departments\\Delete.cshtml",
+              "RelativeToolTip": "BaiGiuaKy\\Views\\Departments\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T07:47:54.198Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Department.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Models\\Department.cs",
+              "RelativeDocumentMoniker": "BaiGiuaKy\\Models\\Department.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Models\\Department.cs",
+              "RelativeToolTip": "BaiGiuaKy\\Models\\Department.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T07:47:49.83Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Views\\Departments\\Edit.cshtml",
+              "RelativeDocumentMoniker": "BaiGiuaKy\\Views\\Departments\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Views\\Departments\\Edit.cshtml*",
+              "RelativeToolTip": "BaiGiuaKy\\Views\\Departments\\Edit.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T07:46:10.484Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Views\\Departments\\Create.cshtml",
+              "RelativeDocumentMoniker": "BaiGiuaKy\\Views\\Departments\\Create.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Views\\Departments\\Create.cshtml*",
+              "RelativeToolTip": "BaiGiuaKy\\Views\\Departments\\Create.cshtml*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T07:45:53.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "StudentsController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Controllers\\StudentsController.cs",
+              "RelativeDocumentMoniker": "BaiGiuaKy\\Controllers\\StudentsController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Controllers\\StudentsController.cs",
+              "RelativeToolTip": "BaiGiuaKy\\Controllers\\StudentsController.cs",
+              "ViewState": "AgIAAIYAAAAAAAAAAAAcwJUAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T07:00:09.946Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "DepartmentsController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Controllers\\DepartmentsController.cs",
+              "RelativeDocumentMoniker": "BaiGiuaKy\\Controllers\\DepartmentsController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Controllers\\DepartmentsController.cs",
+              "RelativeToolTip": "BaiGiuaKy\\Controllers\\DepartmentsController.cs",
+              "ViewState": "AgIAAEsAAAAAAAAAAAAgwEIAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T06:58:44.262Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "StudentViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Models\\StudentViewModel.cs",
+              "RelativeDocumentMoniker": "BaiGiuaKy\\Models\\StudentViewModel.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Models\\StudentViewModel.cs",
+              "RelativeToolTip": "BaiGiuaKy\\Models\\StudentViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T07:10:14.088Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "BaiGiuaKy\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Models\\Student.cs",
+              "RelativeToolTip": "BaiGiuaKy\\Models\\Student.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAA6wBkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T07:18:44.419Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "StudentDb22bitv04Context.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Models\\StudentDb22bitv04Context.cs",
+              "RelativeDocumentMoniker": "BaiGiuaKy\\Models\\StudentDb22bitv04Context.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Models\\StudentDb22bitv04Context.cs",
+              "RelativeToolTip": "BaiGiuaKy\\Models\\StudentDb22bitv04Context.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T06:34:03.994Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BaiGiuaKy\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "BaiGiuaKy\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T07:02:08.668Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Views\\Students\\Edit.cshtml",
+              "RelativeDocumentMoniker": "BaiGiuaKy\\Views\\Students\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Views\\Students\\Edit.cshtml",
+              "RelativeToolTip": "BaiGiuaKy\\Views\\Students\\Edit.cshtml",
+              "ViewState": "AgIAABYAAAAAAAAAAAAMwCEAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T07:31:12.906Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Program.cs",
+              "RelativeDocumentMoniker": "BaiGiuaKy\\Program.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Program.cs",
+              "RelativeToolTip": "BaiGiuaKy\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T06:32:43.743Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\appsettings.json",
+              "RelativeDocumentMoniker": "BaiGiuaKy\\appsettings.json",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\appsettings.json",
+              "RelativeToolTip": "BaiGiuaKy\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-08-01T06:44:10.742Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Views\\Students\\Create.cshtml",
+              "RelativeDocumentMoniker": "BaiGiuaKy\\Views\\Students\\Create.cshtml",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Views\\Students\\Create.cshtml",
+              "RelativeToolTip": "BaiGiuaKy\\Views\\Students\\Create.cshtml",
+              "ViewState": "AgIAABUAAAAAAAAAAAAMwCEAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-08-01T07:30:02.585Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "20250801064818_Init.cs",
+              "DocumentMoniker": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Migrations\\20250801064818_Init.cs",
+              "RelativeDocumentMoniker": "BaiGiuaKy\\Migrations\\20250801064818_Init.cs",
+              "ToolTip": "C:\\Users\\DELL\\Desktop\\B\u00E0i gi\u1EEFa k\u1EF3\\BaiGiuaKy\\BaiGiuaKy\\Migrations\\20250801064818_Init.cs",
+              "RelativeToolTip": "BaiGiuaKy\\Migrations\\20250801064818_Init.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-01T06:48:19.763Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
